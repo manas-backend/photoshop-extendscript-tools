@@ -16,4 +16,4 @@ A collection of open-source Adobe Photoshop ExtendScript (`.jsx`) automation uti
 
 1. **Download or clone this repository:**
    ```bash
-   git clone [https://github.com/manas-backend/photoshop-extendscript-tools.git](https://github.com/manas-backend/photoshop-extendscript-tools.git)
+   git clone https://github.com/manas-backend/photoshop-extendscript-tools.git
